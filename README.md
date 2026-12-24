@@ -34,6 +34,7 @@ Any two free GPIOs work. Safe: 4, 5, 13, 14, 16, 17, 18, 19, 23, 25, 26, 27, 32,
 | `firmware/OLED_Draw.ino` | Same endpoints as above but no page — for the Android app in `android/`. |
 | `firmware/Cat_Play.ino` | A cat batting a ball, drawn with U8g2 primitives, ~20 fps. No Wi-Fi. |
 | `firmware/Serial_Check.ino` | No display at all: prints `tick 1, tick 2…` every second, to prove the board and the USB link are alive. |
+| `firmware/HC_SR04_Test.ino` | HC-SR04 ultrasonic sensor on TRIG **D5** / ECHO **D18**: prints distance in cm every 500 ms. |
 
 ## Web pad (`OLED_Web.ino`)
 
